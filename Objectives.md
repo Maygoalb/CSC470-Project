@@ -1,7 +1,7 @@
-Environment aka graphics:
+# Environment aka graphics:
 
 
 
 
 
-Game rules:
+# Game rules:
