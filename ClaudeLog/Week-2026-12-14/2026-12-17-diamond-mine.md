@@ -26,3 +26,19 @@ Add a new section to the world with a mine entrance and a mine inside it, as rea
   - `Mine/Hill`: about 35 large rocks forming the hill and the cut around the portal, plus the kimberlite face rocks.
   - `Mine/Diamonds`: 81 diamonds placed at random by tracing from the tunnel centre to the walls. 53 are set into walls and ceiling, 10 lie loose on the floor and 18 are clustered in the kimberlite face. They are about 7 to 18 cm, larger than typical real stones so they read in play. Each has the actor tag `Diamond` for future pickup logic.
 - **Checked:** screenshots from inside each tunnel and from outside, and a play test that starts at the entrance (walkable, lit, no mine related errors in the log).
+
+## Problems hit while building (all fixed)
+- **Step in the floor:** a `Tunnel_Cave_10` piece left a 67 cm step, so it was replaced with a mirrored `SM_Tunnel_Cave_1`.
+- **Supports poking through the roof:** posts and the duct were moved inward until they sat fully inside the tube.
+- **Lost rotations:** the transform reset described above stood cap beams on end and flattened the hill rocks. Those pieces were rebuilt with a move helper that keeps rotation and scale.
+- **Sky showing at the working face:** a second large rock was placed behind the kimberlite face to close the gaps.
+- **Diamonds too small to see:** stones were scaled up 1.8x and the material's edge glow and ambient glow were raised.
+- **Kimberlite looked like normal rock:** its blue grey tint was strengthened.
+
+## Camera tour
+On request, the editor viewport was flown through seven stops so the human could watch from Unreal: the outside approach and portal, the main tunnel with its supports and lights, the corner turn and rubble pile, the north branch, the kimberlite face with its diamond cluster, loose floor diamonds, and diamonds set into a tunnel wall. The viewport was only moved; nothing in the level changed.
+
+## Open issues (not fixed yet, waiting on approval)
+- The beacon lantern outside the entrance floats slightly above the ground.
+- Sandy terrain still shows between the rocks of the corner rubble pile.
+- Minor: a faint texture seam is visible on some tunnel walls, which comes from the rock pack itself. Left as is.
